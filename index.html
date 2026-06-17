@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission 4 - To-Do List Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="app-header">
+            <div class="profile-box">
+                <h2 id="user-name">Abdurrobi</h2>
+                <p id="user-role">Full-Stack Developer Student</p>
+            </div>
+            <div class="time-box">
+                <p id="current-date">Memuat tanggal...</p>
+            </div>
+        </header>
+
+        <main class="app-body">
+            <section class="form-section">
+                <h3>Tambah Agenda Baru</h3>
+                <form id="todo-form">
+                    <div class="form-group">
+                        <label for="todo-text">Detail Tugas / Agenda:</label>
+                        <textarea id="todo-text" placeholder="Tulis tugas kamu di sini..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="todo-target-date">Target Hari / Tanggal Pengerjaan:</label>
+                        <input type="date" id="todo-target-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="todo-priority">Level Prioritas:</label>
+                        <select id="todo-priority" required>
+                            <option value="" disabled selected>-- Pilih Prioritas --</option>
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" id="btn-submit">Tambah Tugas</button>
+                </form>
+            </section>
+
+            <section class="list-section">
+                
+                <div class="global-actions">
+                    <button id="btn-delete-all" class="danger-btn">Hapus Semua Tugas</button>
+                </div>
+
+                <div class="columns-container">
+                    <div class="column">
+                        <h3>📋 Kolom To-Do</h3>
+                        <div class="table-wrapper">
+                            <table>
+                                <head>
+                                    <tr>
+                                        <th style="width: 10%;">Status</th>
+                                        <th style="width: 50%;">Tugas</th>
+                                        <th style="width: 20%;">Prioritas</th>
+                                        <th style="width: 20%;">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="todo-list-body">
+                                    </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <h3>✅ Kolom Done</h3>
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th style="width: 60%;">Tugas Selesai</th>
+                                        <th style="width: 20%;">Prioritas</th>
+                                        <th style="width: 20%;">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="done-list-body">
+                                    </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
